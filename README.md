@@ -54,11 +54,11 @@ Any endpoint that accepts a `POST` with form data and returns a 2xx status will 
 
 ## Features
 
-- Responsive layout for desktop, laptop, tablet and phone
-- Accessible mobile menu (focus trap, Escape to close, ARIA state)
+- Phones and tablets show the same side-by-side layout as a laptop, scaled to fit the screen (the viewport is fixed at 1280px in `index.html`; change it back to `width=device-width, initial-scale=1` to restore the stacked mobile layout)
+- Accessible collapsible menu for narrow browser windows (focus trap, Escape to close, ARIA state)
 - Smooth scrolling, active nav highlighting and scroll-reveal animations
-- Typed code-editor hero with pointer parallax
-- Project cards with cursor spotlight and custom CSS/SVG illustrations
+- Typed code-editor hero
+- Project cards with custom CSS/SVG illustrations that animate on hover
 - Timeline that fills as you scroll
 - Back-to-top button with a scroll progress ring
 - Contact form validation with inline, screen-reader-friendly errors
