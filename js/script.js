@@ -228,8 +228,16 @@
     const revealObserver = new IntersectionObserver((entries, observer) => {
       entries.forEach((entry) => {
         if (!entry.isIntersecting) return;
-        entry.target.classList.add('is-revealed');
-        observer.unobserve(entry.target);
+        // Cards in a swipeable row (phones) reveal together, so the ones
+        // still off to the side are ready when they are swiped into view
+        const row = entry.target.parentElement;
+        const group = row && row.matches('.skills-grid, .why-grid')
+          ? $$(':scope > [data-reveal]', row)
+          : [entry.target];
+        group.forEach((el) => {
+          el.classList.add('is-revealed');
+          observer.unobserve(el);
+        });
       });
     }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
 

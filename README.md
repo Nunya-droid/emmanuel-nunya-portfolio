@@ -54,8 +54,8 @@ Any endpoint that accepts a `POST` with form data and returns a 2xx status will 
 
 ## Features
 
-- Phones and tablets show the same side-by-side layout as a laptop, scaled to fit the screen (the viewport is fixed at 1280px in `index.html`; change it back to `width=device-width, initial-scale=1` to restore the stacked mobile layout)
-- Accessible collapsible menu for narrow browser windows (focus trap, Escape to close, ARIA state)
+- Responsive layout built for phones as well as laptops: on phones the skill groups and "Why I build" cards sit side by side in swipeable rows, and the footer links sit in two columns
+- Accessible mobile menu (focus trap, Escape to close, ARIA state)
 - Smooth scrolling, active nav highlighting and scroll-reveal animations
 - Typed code-editor hero
 - Project cards with custom CSS/SVG illustrations that animate on hover
